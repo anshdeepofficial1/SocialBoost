@@ -191,3 +191,7 @@ score another account's data.
 ## Demo login
 
 `test@test.com` / `pass123` (created by the seed data in the development database).
+
+---
+
+**Developer profile:** This repository is part of the public project portfolio of [Anshdeep Singh](https://github.com/anshdeepofficial1). [Official portfolio](https://anshdeepofficial1.vercel.app/about) · [Public project directory](https://anshdeepofficial1.vercel.app/work).
